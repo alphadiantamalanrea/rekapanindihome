@@ -7,7 +7,7 @@ const { JWT } = require('google-auth-library');
 const TOKEN = process.env.BOT_TOKEN;
 const SPREADSHEET_ID = process.env.SPREADSHEET_ID;
 const CLIENT_EMAIL = process.env.CLIENT_EMAIL;
-const PRIVATE_KEY = process.env.PRIVATE_KEY.replace(/\n/g, '\n');
+const PRIVATE_KEY = process.env.PRIVATE_KEY.replace(/\\n/g, '\n');
 
 const bot = new TelegramBot(TOKEN, { polling: true });
 
